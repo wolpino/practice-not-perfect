@@ -1,0 +1,44 @@
+# Copy this file to scripts/config.toml and edit it.
+#   cp scripts/config.example.toml scripts/config.toml
+# scripts/config.toml is gitignored, so your email address stays off GitHub.
+
+[you]
+# Your own address. Emails FROM this address count as "you wrote it".
+email = "you@example.com"
+# Your name as it appears in email subjects. Scheduling tools often send
+# "Interview with <your name>", and the parser would think you are a company.
+# Rows that match this name are dropped.
+name = "Your Name"
+
+[gmail]
+# The Gmail label you put job-search emails under.
+label = "job hunt"
+# Where the unzipped Takeout file lives. Paths are relative to the repo root.
+# Takeout names the file after the label.
+mbox = "data/emails/raw/extracted/job hunt.mbox"
+
+[output]
+# Everything the scripts write goes under this folder.
+dir = "data"
+
+[ghosting]
+# After an interview, how many days of silence before a loop counts as "ghosted".
+days = 30
+
+[domains]
+# Sender domain -> company name.
+# Without an entry, the parser uses the first part of the domain:
+# "stakeholderhealth.com" becomes "Stakeholderhealth". Add a line when that looks wrong.
+# "stakeholderhealth.com" = "Stakeholder Health"
+
+[aliases]
+# Parsed name -> the name you want. Use "" to drop the row.
+# Fixes subject-line fragments, like "Thanks for applying to Slayground - Senior Engineer".
+# "Slayground - Senior Engineer" = "Slayground"
+
+[noise]
+# Extra sender domains to skip, such as recruiting agencies and newsletters.
+# (Common job boards, applicant-tracking systems, and calendar tools are already skipped.)
+domains = []
+# Parsed names to drop.
+names = []

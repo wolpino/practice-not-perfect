@@ -1,0 +1,21 @@
+---
+description: practice-not-perfect job-search skills and the session handoff
+alwaysApply: true
+---
+<!-- Generated from plugin/skills/*/SKILL.md by scripts/sync_cursor.py. Do not edit. -->
+
+# practice-not-perfect
+
+This repo is a job search. Records live in `data/`, practice material in `prep/`.
+
+**Bare greeting** ("hi", "hey", "catch me up") with no task: follow the *Read* part of
+`.cursor/skills/handoff/SKILL.md` before anything else. If the message has a real task, skip this.
+
+When a request matches one of these, read that skill file first and follow it:
+
+| Skill | When | File |
+|---|---|---|
+| `call-sheet` | Write an interview call sheet (a one-page sticky to keep open during a recruiter, hiring-manager, technical, or founder call) in a practice-not-perfect job-search repo. Use when the user says "prep me for X", "make a call sheet", or "I have an interview with X". | `.cursor/skills/call-sheet/SKILL.md` |
+| `file-interview-notes` | File notes from a recruiter or interview call (pasted notes, a meeting-notes export, or a transcript) into a practice-not-perfect job-search repo. Use when the user pastes call notes, says "file this call", "add these to the X notes", or hands over a transcript after an interview. | `.cursor/skills/file-interview-notes/SKILL.md` |
+| `handoff` | Pass work between AI sessions in a practice-not-perfect job-search repo. Use to READ the handoff when the user opens with a bare greeting ("hi", "hey", "catch me up", "what were we doing") and no task. Use to WRITE one when they say "new agent", "next agent", "write a handoff", or "wrap this up". | `.cursor/skills/handoff/SKILL.md` |
+| `loop-depth` | Measure how far each interview loop got (recruiter, hiring manager, technical, onsite/final, offer) and how it ended, from job-search email plus notes, in a practice-not-perfect repo. Use when the user asks "how far did my loops get", "where am I getting rejected", "analyze my job search", "funnel", or wants a loop-depth table. | `.cursor/skills/loop-depth/SKILL.md` |

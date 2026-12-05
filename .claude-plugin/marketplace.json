@@ -1,0 +1,16 @@
+{
+  "name": "practice-not-perfect",
+  "owner": {
+    "name": "practice-not-perfect contributors"
+  },
+  "description": "Skills for running a software engineering job search out of a git repo.",
+  "plugins": [
+    {
+      "name": "practice-not-perfect",
+      "description": "Job-search helpers: interview call sheets, filing call notes, session handoffs, and loop-depth analysis of your job-search email.",
+      "version": "0.1.0",
+      "source": "./plugin",
+      "category": "productivity"
+    }
+  ]
+}

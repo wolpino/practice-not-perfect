@@ -1,0 +1,32 @@
+# Config for the made-up sample mailbox. Used by tests/smoke_test.py,
+# and by docs/analyze-your-email.md for a dry run before you use your own mail.
+#   python3 scripts/run_all.py --config examples/config.sample.toml
+
+[you]
+email = "bea.winters@example.com"
+name = "Bea Winters"
+
+[gmail]
+label = "job hunt"
+mbox = "examples/sample.mbox"
+
+[output]
+dir = "examples/output"
+
+[ghosting]
+days = 30
+
+[domains]
+"stakeholderhealth.example" = "Stakeholder Health"
+"magicbox.example" = "Magic Box Software"
+"scythesecurity.example" = "Scythe Security"
+"bronzeanalytics.example" = "Bronze Analytics"
+"garlicpress.example" = "Garlic Press"
+"mayorsoffice.example" = "Mayor's Office Digital"
+
+[aliases]
+"Slayground - Senior Full-Stack Engineer" = "Slayground"
+
+[noise]
+domains = ["watchtowerrecruiting.example"]
+names = []

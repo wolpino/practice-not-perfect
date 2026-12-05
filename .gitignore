@@ -1,0 +1,13 @@
+# Your config holds your email address.
+scripts/config.toml
+
+# Your real mailbox. Never commit it.
+data/emails/raw/
+*.mbox
+!examples/sample.mbox
+
+# Output from running the scripts on the sample.
+examples/output/
+
+__pycache__/
+.DS_Store

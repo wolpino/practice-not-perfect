@@ -1,0 +1,10 @@
+{
+  "name": "practice-not-perfect",
+  "description": "Job-search helpers: interview call sheets, filing call notes, session handoffs, and loop-depth analysis of your job-search email.",
+  "version": "0.1.0",
+  "author": {
+    "name": "practice-not-perfect contributors"
+  },
+  "license": "MIT",
+  "keywords": ["job-search", "interviews", "career"]
+}
