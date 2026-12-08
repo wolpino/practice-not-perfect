@@ -19,9 +19,9 @@ A **skill** is a short instruction file the assistant reads when your request ma
 1. **Open your copy of this repo** in a terminal, then start Claude Code with `claude`.
 2. **Install the plugin in one step.** Type:
    ```
-   /plugin install practice-not-perfect --marketplace <github-user>/practice-not-perfect
+   /plugin install practice-not-perfect --marketplace wolpino/practice-not-perfect
    ```
-   Replace `<github-user>` with the GitHub account you got this kit from. (Needs Claude Code 2.1.275 or newer. Check with `claude --version`.)
+   (Needs Claude Code 2.1.275 or newer. Check with `claude --version`.)
 3. **Or, in two steps** (older Claude Code, or a local copy). First add the marketplace, which is the list of plugins this repo offers. Then install from it:
    ```
    /plugin marketplace add ./

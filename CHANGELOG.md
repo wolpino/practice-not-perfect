@@ -2,7 +2,7 @@
 
 Newest first. Versions match `plugin/.claude-plugin/plugin.json`.
 
-## Unreleased
+## 0.2.0 — 2026-12-08
 
 - `data/companies/_template/`: a blank company folder. New companies start here, not from the example.
 - `file-interview-notes` now files anything pasted (a JD, a recruiter email, a dump), not only call notes.

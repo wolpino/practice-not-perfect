@@ -75,7 +75,7 @@ Full steps: [docs/analyze-your-email.md](docs/analyze-your-email.md)
 
 ### 3. Add the agent skills
 
-1. **Claude Code:** run `/plugin install practice-not-perfect --marketplace <github-user>/practice-not-perfect`. Use the GitHub account you got this kit from.
+1. **Claude Code:** run `/plugin install practice-not-perfect --marketplace wolpino/practice-not-perfect`.
 2. **Cursor:** the rules are already in `.cursor/`. Open the repo in Cursor.
 3. Say "hi" to read the handoff, or "prep me for my call with X".
 4. Paste anything (notes, a JD, a recruiter email) and say "file this". Messy is fine.
