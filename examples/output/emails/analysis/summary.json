@@ -1,0 +1,19 @@
+{
+  "total_messages": 35,
+  "unassigned_messages": 3,
+  "latest_email": "2026-11-20",
+  "companies_found": 9,
+  "companies_applied": 9,
+  "had_a_real_interview": 6,
+  "got_past_recruiter": 3,
+  "reached_technical": 2,
+  "reached_onsite_or_final": 1,
+  "offer": 1,
+  "outcomes": {
+    "rejected": 3,
+    "ghosted": 1,
+    "withdrew": 2,
+    "offer": 1
+  },
+  "canceled_before_loop": 1
+}

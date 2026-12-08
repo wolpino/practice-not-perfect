@@ -76,6 +76,13 @@ def main() -> int:
                     "emails/analysis/companies.csv", "emails/by-company/stakeholder-health.md"]:
             check(f"wrote {rel}", (out / rel).exists())
 
+        # The committed demo output (shown on GitHub) matches a fresh run.
+        committed = ROOT / "examples/output"
+        fresh = {p.relative_to(out): p.read_bytes() for p in out.rglob("*") if p.is_file()}
+        shown = {p.relative_to(committed): p.read_bytes() for p in committed.rglob("*") if p.is_file()}
+        check("examples/output/ matches a fresh run", fresh == shown,
+              "run: python3 scripts/run_all.py --config examples/config.sample.toml")
+
         # 3. Tracker: the right companies, and the noise is gone.
         tracker = rows(out / "tracker.csv")
         check("tracker has the 9 sample companies", set(tracker) == EXPECTED_COMPANIES,

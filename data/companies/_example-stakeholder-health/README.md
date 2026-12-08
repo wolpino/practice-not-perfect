@@ -1,7 +1,7 @@
 # Stakeholder Health (example)
 
 > **This is a made-up example.** Bea Winters, Stakeholder Health, and everyone here are fictional.
-> Copy this folder to start a real company: `cp -r data/companies/_example-stakeholder-health data/companies/<company>`
+> Read it to see what a finished loop looks like. To start a real company, copy [`../_template/`](../_template/) instead.
 
 **Status:** Offer accepted (2026-09-10). Loop closed.
 

@@ -11,7 +11,9 @@ Needs Python 3.11 or newer. Check with `python3 --version`. Nothing to install.
 python3 scripts/run_all.py --config examples/config.sample.toml
 ```
 
-Then open `examples/output/loops.md`. That's Bea Winters' made-up search: 9 companies, 6 interviews, 1 offer. Your result will look like it.
+Then open `examples/output/loops.md`. That's the made-up search of Bea Winters, the example candidate: 9 companies, 6 interviews, 1 offer. Your result will look like it.
+
+Just want to look? [`examples/output/loops.md`](../examples/output/loops.md) is already in the repo.
 
 ## Steps
 

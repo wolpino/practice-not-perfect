@@ -10,7 +10,7 @@ A **skill** is a short instruction file the assistant reads when your request ma
 | Skill | Say something like | It does |
 |---|---|---|
 | `call-sheet` | "Prep me for my recruiter call with Magic Box" | Reads the company folder and your `prep/`, then writes a one-page call sheet |
-| `file-interview-notes` | "File this call" + your pasted notes | Writes `notes.md`, updates the company README, marks the call sheet used |
+| `file-interview-notes` | "File this call" + your notes, or "file this" + anything: a JD, a recruiter email, a dump | Sorts it, makes the company folder if needed, writes `notes.md` and the README, marks the call sheet used |
 | `handoff` | "hi" (to read) / "new agent" (to write) | Reads or writes `handoffs/NEXT.md` so a new session can continue |
 | `loop-depth` | "How far did my loops get?" | Runs the email script, applies the counting rules, asks you about unclear rows |
 
@@ -49,7 +49,7 @@ claude plugin install practice-not-perfect@practice-not-perfect
 ## Tips
 
 - **Fill in `prep/standing-lines.md` first.** The skills read it. Without it, they leave `[fill in]` gaps rather than guess.
-- **Paste notes the same day.** Messy is fine. The skill sorts out "what they said" from "what you said".
+- **Paste things the same day.** Messy is fine. The skill sorts notes from JDs from emails, and "what they said" from "what you said".
 - **End long sessions with "new agent".** The next session starts from that note.
 - **Check numbers.** The skills are told never to invent salary, team size, or process steps. Still, read before you rely on it.
 

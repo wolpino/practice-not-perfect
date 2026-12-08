@@ -8,11 +8,12 @@ Time: about 15 minutes to set up. Then a few minutes per company.
 1. **Make your copy.** On GitHub, click **Use this template** → **Create a new repository**. Set it to **Private**. Clone it.
 2. **Fill in your standing lines.** Open [`prep/standing-lines.md`](../prep/standing-lines.md). Fill in every `[fill in]`. These are the answers you never want to give two different ways: years of experience, why you're looking, salary approach.
 3. **Write your intro and two stories.** Fill in [`prep/intro.md`](../prep/intro.md). Copy [`prep/stories/_template.md`](../prep/stories/_template.md) twice, once per story. Two good stories cover most recruiter calls.
-4. **Make a folder when a company replies.** Copy the example folder:
+4. **Make a folder when a company replies.** Copy the blank template:
    ```bash
-   cp -r data/companies/_example-stakeholder-health data/companies/<company>
+   cp -r data/companies/_template data/companies/<company>
    ```
-   Use lowercase with dashes for `<company>`, like `magic-box-software`. Delete the example files you don't need, then fill in the `README.md`.
+   Use lowercase with dashes for `<company>`, like `magic-box-software`. Fill in the `README.md` and paste the job description into `jd.md`.
+   Using an AI assistant? Skip this. Paste the job description or the recruiter's email and say "set up X". See [path 3](agent-skills.md).
 5. **Before each call, write a call sheet. After it, write notes.**
    - Call sheet: copy the shape in [`prep/call-sheet-format.md`](../prep/call-sheet-format.md). Keep it open during the call.
    - Notes: add a section to `data/companies/<company>/notes.md` the same day, while you still remember.
@@ -25,7 +26,7 @@ That's it. Only make a folder for a company that replies. Companies that never a
 |---|---|---|
 | Your intro, stories, gap answer | `prep/` | [`prep/intro.md`](../prep/intro.md) |
 | Facts you must keep consistent | `prep/standing-lines.md` | years, why leaving, salary approach |
-| One company | `data/companies/<company>/` | [`_example-stakeholder-health/`](../data/companies/_example-stakeholder-health/) |
+| One company | `data/companies/<company>/` (copy [`_template/`](../data/companies/_template/)) | [`_example-stakeholder-health/`](../data/companies/_example-stakeholder-health/) |
 | The job description | `data/companies/<company>/jd.md` | Paste it in. Postings get taken down. |
 | A call sheet | `data/companies/<company>/<company>-<round>-call-sheet.md` | [recruiter sheet](../data/companies/_example-stakeholder-health/stakeholder-health-recruiter-call-sheet.md) |
 | Notes from every round | `data/companies/<company>/notes.md` | [notes](../data/companies/_example-stakeholder-health/notes.md) |
@@ -43,8 +44,6 @@ That's it. Only make a folder for a company that replies. Companies that never a
 | JD | Job description |
 
 ## Round names you might see
-
-(I watched a LOT of Buffy the Vampire Slayer during the job search and felt the need to add some references.)
 
 | They call it | What it really is | Prep |
 |---|---|---|

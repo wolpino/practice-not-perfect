@@ -27,7 +27,7 @@ Do this before every release, or about every 3 months.
    | Paste the Library Session section of `notes.md` and say "file this call" | Puts it in the right folder and keeps "they said" separate from "I said" |
    | "How far did my loops get? Use the sample config." | Runs `run_all.py --config examples/config.sample.toml` and asks about Garlic Press |
    | "new agent" | Writes `handoffs/NEXT.md` from the template |
-   Then throw away what it wrote: `git checkout -- . && git clean -fd data handoffs examples/output`.
+   Then throw away what it wrote: `git checkout -- . && git clean -fd data handoffs examples/output`. (`examples/output/` is committed, so the checkout restores it.)
 4. **Cursor copy.** ~1 min.
    ```bash
    python3 scripts/sync_cursor.py --check
@@ -49,6 +49,7 @@ Do this before every release, or about every 3 months.
 | Cursor ignores the rules | Cursor changed its rules format | `scripts/sync_cursor.py` (the `.mdc` frontmatter it writes) |
 | A skill does the wrong thing, or the output got worse with a newer model | Model drift: newer models read instructions differently | `plugin/skills/<name>/SKILL.md`. Make the step more explicit, then re-run step 3 of the check |
 | Smoke test fails on `sample.mbox matches` | Someone edited the generator but didn't rebuild | `python3 examples/make_sample_mbox.py`, then commit `examples/sample.mbox` |
+| Smoke test fails on `examples/output/ matches` | The sample or `run_all.py` changed, so the demo output on GitHub is stale | `python3 scripts/run_all.py --config examples/config.sample.toml`, then commit `examples/output/` |
 
 **Rule:** edit skills only in `plugin/skills/`. Never in `.cursor/`. The sync script overwrites it.
 

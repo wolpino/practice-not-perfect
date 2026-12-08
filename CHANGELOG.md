@@ -2,6 +2,13 @@
 
 Newest first. Versions match `plugin/.claude-plugin/plugin.json`.
 
+## Unreleased
+
+- `data/companies/_template/`: a blank company folder. New companies start here, not from the example.
+- `file-interview-notes` now files anything pasted (a JD, a recruiter email, a dump), not only call notes.
+- README: a by-hand vs AI table, and a line introducing Bea Winters' example.
+- `examples/output/` is committed so the demo result shows on GitHub. The smoke test keeps it current.
+
 ## 0.1.0 — 2026-12-04
 
 - First release.

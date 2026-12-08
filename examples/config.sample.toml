@@ -1,5 +1,6 @@
 # Config for the made-up sample mailbox. Used by tests/smoke_test.py,
 # and by docs/analyze-your-email.md for a dry run before you use your own mail.
+# Its output, examples/output/, is committed so people can see it on GitHub.
 #   python3 scripts/run_all.py --config examples/config.sample.toml
 
 [you]
