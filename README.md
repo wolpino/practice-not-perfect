@@ -1,8 +1,28 @@
 # practice-not-perfect
 
 A kit for running a software engineering job search out of one folder.
-It was built during a real search: hundreds of applications, dozens of interviews, one offer.
-Everything in it is made up. The example candidate is Bea Winters, and the example company is Stakeholder Health.
+It was built based on what was used during a real search: hundreds of applications, dozens of interviews, one offer.
+
+A note on how this was made: I built this with Claude, starting from the repo I used in my own interview prep. Every example passes its automated checks, but I haven't reviewed every line by hand. If something's off, please open an issue.
+
+## What's in here
+
+```
+prep/                 blank templates you fill once and reuse
+data/companies/       one folder per company (copy the _example- one)
+scripts/run_all.py    email -> tracker, funnel, loop-depth table
+examples/sample.mbox  a fake inbox to try the scripts on
+plugin/               Claude Code skills (the source of truth)
+.cursor/              the same skills for Cursor (generated from plugin/)
+handoffs/NEXT.md      where an AI session leaves notes for the next one
+```
+
+**Prep vs data:** if you'd practice saying it, it goes in `prep/`. If it's a fact about a company or an application, it goes in `data/`.
+
+## Requirements
+
+- Python 3.11 or newer, for the scripts. Nothing to `pip install`.
+- Optional: Claude Code or Cursor, for path 3.
 
 ## What do you want to do?
 
@@ -44,24 +64,6 @@ Full steps: [docs/analyze-your-email.md](docs/analyze-your-email.md)
 
 Full steps: [docs/agent-skills.md](docs/agent-skills.md)
 
-## What's in here
-
-```
-prep/                 blank templates you fill once and reuse
-data/companies/       one folder per company (copy the _example- one)
-scripts/run_all.py    email -> tracker, funnel, loop-depth table
-examples/sample.mbox  a fake inbox to try the scripts on
-plugin/               Claude Code skills (the source of truth)
-.cursor/              the same skills for Cursor (generated from plugin/)
-handoffs/NEXT.md      where an AI session leaves notes for the next one
-```
-
-**Prep vs data:** if you'd practice saying it, it goes in `prep/`. If it's a fact about a company or an application, it goes in `data/`.
-
-## Requirements
-
-- Python 3.11 or newer, for the scripts. Nothing to `pip install`.
-- Optional: Claude Code or Cursor, for path 3.
 
 ## Privacy
 

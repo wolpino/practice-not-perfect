@@ -1,6 +1,6 @@
 # Path 1: Start a search
 
-Goal: one place for every company, and prep you write once and reuse.
+Goal: one folder for every company, and prep you write once and reuse.
 Time: about 15 minutes to set up. Then a few minutes per company.
 
 ## Steps
@@ -44,7 +44,7 @@ That's it. Only make a folder for a company that replies. Companies that never a
 
 ## Round names you might see
 
-Companies give rounds cute names. Under the name, it's almost always one of five things. The Stakeholder Health example uses three of these. The other two are here so you'll recognize them.
+(I watched a LOT of Buffy the Vampire Slayer during the job search and felt the need to add some references.)
 
 | They call it | What it really is | Prep |
 |---|---|---|
@@ -53,10 +53,3 @@ Companies give rounds cute names. Under the name, it's almost always one of five
 | Patrol | Live debugging or an on-call exercise: find the bug in a codebase you've never seen | Practice reading logs and stack traces out loud. |
 | Library Session | System design with the team | Ask about scale and users first. Draw boxes. Name the tradeoffs. |
 | Graduation | The final panel | Have one fresh story per interviewer. Bring questions for each. |
-
-## Tips from a long search
-
-- **Paste the job description into the folder** on the day you apply. Postings disappear.
-- **What you said in round 1 is binding in round 3.** Read your notes before every call.
-- **Write notes the same day.** Next week you won't remember who said what.
-- **A recruiter saying "that sounds fine" is not a yes from the hiring manager.**
